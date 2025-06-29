@@ -1,2 +1,4 @@
 # Usage
-* [Usage](https://github.com/iss4cf0ng/DuplexSpyCS/wiki/Usage)
+- [Usage](https://github.com/iss4cf0ng/DuplexSpyCS/wiki/Usage)
+    - [Listen](https://github.com/iss4cf0ng/DuplexSpyCS/wiki/Usage#listen)
+    - [Build](https://github.com/iss4cf0ng/DuplexSpyCS/wiki/Usage#build)
