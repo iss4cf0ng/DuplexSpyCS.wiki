@@ -11,7 +11,7 @@ This tool is for education purpose only, please do not use for illegal purpose.
 - Information
     - Basic Info
     - Patch
-    ![](![](https://github.com/iss4cf0ng/DuplexSpyCS/blob/main/png/wiki/device.png))
+    ![](https://github.com/iss4cf0ng/DuplexSpyCS/blob/main/png/wiki/device.png)
 
 # Screenshot
 ![](https://github.com/iss4cf0ng/DuplexSpyCS/blob/main/png/main.png)
